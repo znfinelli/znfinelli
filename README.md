@@ -59,7 +59,7 @@ I am passionate about bridging the gap between cognitive psychology and computat
 
 I am diving deep into the intersection of robotics and advanced learning algorithms. My focus for the upcoming semesters includes:
 
-* 🧠 **Cognitive Robotics & Deep Learning**
+* 🦾 **Cognitive Robotics & Deep Learning**
 * 🕸️ **Knowledge & Representation Engineering**
 * 🔄 **Self-Organizing Systems & Unsupervised Learning**
 * 🤖 **Multi-Robot Systems & Artificial Vision**
