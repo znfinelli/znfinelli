@@ -2,7 +2,7 @@
 
 ### 🤖 M.Sc. Artificial Intelligence Student @ UPC
 
-I am currently pursuing my Master's in **Artificial Intelligence** at the **Universitat Politècnica de Catalunya** in Barcelona, Spain. Originally from the US, I graduated Summa Cum Laude from the **University of Georgia** with an A.B. in **Cognitive Science**.
+I am currently pursuing my Master's in **Artificial Intelligence** at the **Universitat Politècnica de Catalunya** in Barcelona, Spain. Originally from the U.S., I graduated Summa Cum Laude from the **University of Georgia** with an A.B. in **Cognitive Science**.
 
 I am passionate about bridging the gap between cognitive psychology and computational intelligence. My research interests are in **Artificial General Intelligence (AGI)**, **Knowledge Representation**, and **Multi-Agent Systems**.
 
