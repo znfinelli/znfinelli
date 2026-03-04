@@ -1,6 +1,6 @@
 ## Hi there, I'm Zoë! 👋
 
-### 🤖 M.Sc. Artificial Intelligence Student @ UPC
+### 🤖 M.Sc. Artificial Intelligence Student @ UPC, AI Engineer Intern @ HP Inc. Sant Cugat
 
 I am currently pursuing my Master's in **Artificial Intelligence** at the **Universitat Politècnica de Catalunya** in Barcelona, Spain. Originally from the U.S., I graduated Summa Cum Laude from the **University of Georgia** with an A.B. in **Cognitive Science**.
 
@@ -10,19 +10,25 @@ I am passionate about bridging the gap between cognitive psychology and computat
 
 ### 🛠️ Technical Skills
 
-**💻 Languages**
+**🌟 Top Languages**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/-MATLAB-e76900?style=flat&logo=mathworks&logoColor=white)
-![R](https://img.shields.io/badge/-R-276DC3?style=flat&logo=r&logoColor=white)
 ![PDDL](https://img.shields.io/badge/-PDDL-555555?style=flat)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**📈 Climbing in Proficiency** 
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?
+![R](https://img.shields.io/badge/-R-276DC3?style=flat&logo=r&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
 **🧠 Data Science & AI**
 
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![NLTK](https://img.shields.io/badge/-NLTK-3776AB?style=flat&logo=python&logoColor=white)
@@ -59,6 +65,7 @@ I am diving deep into the intersection of robotics and advanced learning algorit
 * 🦾 **Cognitive Robotics & Deep Learning**
 * 🕸️ **Knowledge & Representation Engineering**
 * 🔄 **Self-Organizing Systems & Unsupervised Learning**
+* 🏫 **Memory & Experienced Based Learning**
 * 🤖 **Multi-Robot Systems & Artificial Vision**
 
 ---
